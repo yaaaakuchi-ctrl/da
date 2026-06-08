@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Контакты - Lash Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:opsz,wght@14..32,300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fffaf5;
+            color: #2e241f;
+            line-height: 1.5;
+        }
+
+        h1, h2, h3, .nav-link, .btn, .hero-title, .contact-block h2 {
+            font-family: 'Playfair Display', serif;
+        }
+
+                .navbar {
+            background: #fffaf5;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #f0e0d4;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .nav-link {
+            background: transparent;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            color: #4a2c21;
+            transition: 0.2s;
+            display: inline-block;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .nav-link:hover {
+            background: #f3e1d4;
+        }
+
+        .nav-link.active {
+            background: #b45f3b;
+            color: white;
+        }
+
+        
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        
+        .hero {
+            text-align: center;
+            background: #fff2ea;
+            padding: 2rem;
+            border-radius: 40px;
+            margin-bottom: 2rem;
+        }
+
+        .hero-title {
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: #b45f3b;
+        }
+
+        .hero-sub {
+            font-size: 0.9rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #b56d48;
+            margin-top: 0.5rem;
+            font-family: 'Inter', sans-serif;
+        }
+
+        
+        .map-placeholder {
+            background: #ecd9cb;
+            padding: 1.5rem;
+            text-align: center;
+            border-radius: 28px;
+            margin: 1rem 0;
+        }
+
+        
+        .contact-block {
+            background: white;
+            border-radius: 32px;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border: 1px solid #f3e2d6;
+        }
+
+        .contact-block h2 {
+            color: #b45f3b;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+            cursor: pointer;
+        }
+
+        .contact-item {
+            padding: 0.5rem 0;
+            border-bottom: 1px solid #f0e0d4;
+        }
+
+        .contact-item a {
+            color: #b45f3b;
+            text-decoration: none;
+        }
+
+                input, select, textarea {
+            width: 100%;
+            padding: 0.8rem;
+            margin: 0.5rem 0;
+            border: 1px solid #ebd9ce;
+            border-radius: 20px;
+            font-family: 'Inter', sans-serif;
+            font-size: 0.9rem;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: #b45f3b;
+        }
+
+                .btn {
+            display: inline-block;
+            background: #b45f3b;
+            color: white;
+            padding: 0.7rem 1.8rem;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .btn:hover {
+            background: #9a4c2c;
+        }
+
+        
+        .success-message {
+            background: #d4edda;
+            color: #155724;
+            padding: 0.8rem;
+            border-radius: 20px;
+            margin-top: 1rem;
+            text-align: center;
+            display: none;
+        }
+
+        
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #f8ede6;
+            margin-top: 2rem;
+            color: #7a5a48;
+            font-size: 0.85rem;
+        }
+    </style>
+</head>
+<body>
+
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-link">🏠 Главная</a>
+        <a href="price.html" class="nav-link">💰 Прайс</a>
+        <a href="gallery.html" class="nav-link">✨ Галерея</a>
+        <a href="contacts.html" class="nav-link active">📞 Контакты</a>
+    </div>
+</nav>
+
+<main class="container">
+        <div class="hero">
+        <div class="hero-title">Контакты и запись</div>
+        <div class="hero-sub">Будем рады каждому!</div>
+    </div>
+
+    
+    <div class="map-placeholder">
+        <strong>📍 г. Москва, ул. Авангардная, д. 7</strong><br>
+        Бизнес центр "КипФин", 2 этаж, кабинет 202
+    </div>
+
+    
+    <div class="contact-block">
+    <h2>📱 Контакты</h2>
+    <div class="contact-item">📞 Телефон: +7 (910) 483-67-87</div>
+    <div class="contact-item">💬 WhatsApp: +7 (910) 483-67-87</div>
+    <div class="contact-item">📧 Email: lash.studio@mail.ru</div>
+    </div>
+    
+    <div class="contact-block">
+        <h2>📝 Онлайн-запись</h2>
+        <form id="appointmentForm">
+            <input type="text" id="userName" placeholder="Ваше имя" required>
+            <input type="tel" id="userPhone" placeholder="Номер телефона" required>
+            <select id="userService">
+                <option value="">Выберите услугу</option>
+                <option>Классическое наращивание (2D)</option>
+                <option>Объемное наращивание (3D)</option>
+                <option>Голливудский объем (5D)</option>
+                <option>Ламинирование ресниц</option>
+                <option>Коррекция</option>
+                <option>Снятие ресниц</option>
+            </select>
+            <input type="date" id="userDate">
+            <input type="time" id="userTime">
+            <textarea id="userMessage" rows="3" placeholder="Дополнительные пожелания..."></textarea>
+            <button type="submit" class="btn">✏️ Отправить заявку</button>
+        </form>
+        <div id="successMessage" class="success-message">✅ Заявка отправлена! Мы свяжемся с вами в ближайшее время 🎀</div>
+    </div>
+</main>
+
+<footer>
+    <p>Lash Studio — искусство безупречных ресниц. Ждём вас в нашей уютной студии.</p>
+    <p>© 2026</p>
+</footer>
+
+<script>
+        const form = document.getElementById('appointmentForm');
+    const successDiv = document.getElementById('successMessage');
+
+    
+    form.addEventListener('submit', function(event) {
+        event.preventDefault();
+
+        const name = document.getElementById('userName').value;
+        const phone = document.getElementById('userPhone').value;
+        const service = document.getElementById('userService').value;
+        const date = document.getElementById('userDate').value;
+        const time = document.getElementById('userTime').value;
+        const message = document.getElementById('userMessage').value;
+
+        if (!name || !phone) {
+            alert('Пожалуйста, заполните имя и номер телефона');
+            return;
+        }
+
+        let applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+        
+        applications.push({
+            id: Date.now(),
+            created: new Date().toLocaleString(),
+            name: name,
+            phone: phone,
+            service: service,
+            date: date,
+            time: time,
+            message: message
+        });
+        
+        localStorage.setItem('lash_applications', JSON.stringify(applications));
+
+        successDiv.style.display = 'block';
+        form.reset();
+        
+        setTimeout(() => {
+            successDiv.style.display = 'none';
+        }, 3000);
+    });
+
+        let clickCount = 0;
+    const formTitle = document.querySelector('.contact-block:last-child h2');
+    
+    if (formTitle) {
+        formTitle.style.cursor = 'pointer';
+        formTitle.title = 'Нажмите 5 раз для просмотра заявок';
+        
+        formTitle.addEventListener('click', function() {
+            clickCount++;
+            if (clickCount >= 5) {
+                const applications = JSON.parse(localStorage.getItem('lash_applications') || '[]');
+                
+                if (applications.length === 0) {
+                    alert('📭 Пока нет заявок');
+                } else {
+                    let message = '📋 СПИСОК ЗАЯВОК:\n\n';
+                    for (let i = applications.length - 1; i >= 0; i--) {
+                        const app = applications[i];
+                        message += `━━━━━━━━━━━━━━━━━━━━\n`;
+                        message += `📅 ${app.created}\n`;
+                        message += `👤 Имя: ${app.name}\n`;
+                        message += `📞 Телефон: ${app.phone}\n`;
+                        message += `💅 Услуга: ${app.service || 'Не выбрана'}\n`;
+                        message += `📆 Дата: ${app.date || 'Не указана'} ${app.time || ''}\n`;
+                        message += `💬 Пожелания: ${app.message || 'Нет'}\n\n`;
+                    }
+                    alert(message);
+                }
+                clickCount = 0;
+            }
+        });
+    }
+</script>
+
+</body>
+</html>

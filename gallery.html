@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>Наши работы - Lash Studio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Inter:opsz,wght@14..32,300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fffaf5;
+            color: #2e241f;
+            line-height: 1.5;
+        }
+
+        h1, h2, h3, .nav-link, .work-title {
+            font-family: 'Playfair Display', serif;
+        }
+
+        .navbar {
+            background: #fffaf5;
+            padding: 1rem 1.5rem;
+            border-bottom: 1px solid #f0e0d4;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .nav-container {
+            max-width: 1100px;
+            margin: 0 auto;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 0.5rem;
+        }
+
+        .nav-link {
+            background: transparent;
+            text-decoration: none;
+            font-size: 1rem;
+            font-weight: 600;
+            padding: 0.5rem 1.2rem;
+            border-radius: 40px;
+            color: #4a2c21;
+            transition: 0.2s;
+            display: inline-block;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .nav-link:hover {
+            background: #f3e1d4;
+        }
+
+        .nav-link.active {
+            background: #b45f3b;
+            color: white;
+        }
+
+        .hero {
+            text-align: center;
+            background: #fff2ea;
+            padding: 2rem 1rem;
+            border-radius: 40px;
+            margin: 2rem 1.5rem 0 1.5rem;
+        }
+
+        .hero-title {
+            font-size: 2.8rem;
+            font-weight: 800;
+            color: #b45f3b;
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .hero-sub {
+            font-size: 1rem;
+            text-transform: uppercase;
+            letter-spacing: 3px;
+            color: #b56d48;
+            margin-bottom: 0.5rem;
+        }
+
+        .content {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 2rem;
+            background: white;
+            border-radius: 32px;
+            border: 1px solid #f3e2d6;
+        }
+
+        .content h1 {
+            color: #3e2a1f;
+            text-align: center;
+            font-size: 2.2rem;
+            font-weight: 700;
+            margin-bottom: 0.5rem;
+            font-family: 'Playfair Display', serif;
+        }
+
+        .content > p {
+            text-align: center;
+            color: #5e4230;
+            margin-bottom: 2rem;
+        }
+
+        .gallery {
+            display: flex;
+            gap: 1.5rem;
+            overflow-x: auto;
+            scroll-snap-type: x mandatory;
+            padding-bottom: 1rem;
+        }
+
+        .work-card {
+            flex-shrink: 0;
+            scroll-snap-align: start;
+            background: #fef6f0;
+            border-radius: 28px;
+            width: 280px;
+            padding: 1rem;
+            text-align: center;
+            border: 1px solid #f3e2d6;
+        }
+
+        .work-photo {
+            background: #ecd9cb;
+            width: 100%;
+            height: 260px;
+            border-radius: 20px;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .work-photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .work-title {
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: #b45f3b;
+            margin: 0.8rem 0 0.3rem;
+        }
+
+        .work-card p {
+            font-size: 0.85rem;
+            color: #5e4230;
+        }
+
+        .info-note {
+            text-align: center;
+            margin-top: 2rem;
+            padding: 1rem;
+            background: #fff2ea;
+            border-radius: 28px;
+            font-size: 0.9rem;
+            color: #b56d48;
+        }
+
+        .btn {
+            display: inline-block;
+            background: #b45f3b;
+            color: white;
+            padding: 0.7rem 1.8rem;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: 0.2s;
+            font-size: 0.95rem;
+            border: none;
+            cursor: pointer;
+            font-family: 'Playfair Display', serif;
+            margin-top: 0.5rem;
+        }
+
+        .btn:hover {
+            background: #9a4c2c;
+        }
+
+        footer {
+            text-align: center;
+            padding: 1.5rem;
+            background: #f8ede6;
+            margin-top: 2rem;
+            color: #7a5a48;
+            font-size: 0.85rem;
+        }
+
+        @media (max-width: 768px) {
+            .hero-title { font-size: 2rem; }
+            .content { margin: 1rem; padding: 1rem; }
+            .work-card { width: 260px; }
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="nav-container">
+        <a href="index.html" class="nav-link">🏠 Главная</a>
+        <a href="price.html" class="nav-link">💰 Прайс</a>
+        <a href="gallery.html" class="nav-link active">✨ Галерея</a>
+        <a href="contacts.html" class="nav-link">📞 Контакты</a>
+    </div>
+</nav>
+
+<div class="hero">
+    <div class="hero-title">Наши работы</div>
+    <div class="hero-sub">Результаты, которые говорят сами за себя</div>
+</div>
+
+<div class="content">
+    <h1>📸 Фото наших работ</h1>
+    <p>Примеры идеальных ресниц от наших мастеров</p>
+
+        <div class="gallery">
+                <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/e6/3f/79/e63f7909de0aa24589a000cc30850c45.jpg" alt="Классический объем">
+            </div>
+            <div class="work-title">Классический объем</div>
+            <p>Естественный и красивый взгляд, ресница к реснице</p>
+        </div>
+
+                <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/c0/26/c7/c026c7d68dd869aef03c488faa1d6556.jpg" alt="3D объем">
+            </div>
+            <div class="work-title">3D объем</div>
+            <p>Пушистые и выразительные ресницы с лёгким эффектом</p>
+        </div>
+
+                <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/1200x/57/c6/31/57c6318a53faef7a48a8a90934683773.jpg" alt="Голливудский объем">
+            </div>
+            <div class="work-title">Голливудский объем</div>
+            <p>Эффект кукольных ресниц, максимальная пышность</p>
+        </div>
+
+                <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/1200x/78/be/f5/78bef5f8dcb49ddd994efcd12ac99e0c.jpg" alt="Ламинирование ресниц">
+            </div>
+            <div class="work-title"> Ламинирование</div>
+            <p>Ухоженный изгиб, здоровый блеск без наращивания</p>
+        </div>
+
+                <div class="work-card">
+            <div class="work-photo">
+                <img src="https://i.pinimg.com/736x/26/4a/cc/264acc2bc50e18d5f3a7a944d7cabb2b.jpg" alt="Лучики">
+            </div>
+            <div class="work-title"> Лучики</div>
+            <p>Лучистый эффект для особого настроения</p>
+        </div>
+    </div>
+
+    <div class="info-note">
+        <div style="margin-top: 0.8rem;">
+            <a href="contacts.html" class="btn">📅 Записаться на процедуру</a>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <p>Lash Studio — искусство безупречных ресниц. Ждём вас в нашей уютной студии.</p>
+    <p style="margin-top: 0.5rem; font-size: 0.75rem;">© 2026</p>
+</footer>
+
+</body>
+</html>
